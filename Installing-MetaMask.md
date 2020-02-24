@@ -1,4 +1,4 @@
-Installing MetaMask - In Progress
+Installing MetaMask - (image uploads in progress)
 
 # Installing MetaMask and Adding GBA Tokens to Your Wallet
 
