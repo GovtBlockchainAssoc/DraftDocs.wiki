@@ -30,3 +30,21 @@ You can drag the words to their correct positions in the confirmation box to com
 Click **Confirm**.
 
 The MetaMask add-on is installed and ready to use.
+
+# Adding GBA Tokens to Your MetaMask Wallet
+
+* Log into your MetaMask account, open the menu then click **Add Token**.
+
+* Click **Add Token** again.
+
+* Click Custom Token.
+  * Enter the GBA Token information:
+  * Token Contract Address:  TBD (?on etherscan.io)
+  * Token Symbol:   GBA 
+  * Decimals of Precision:   8
+
+* Click **Next**.
+
+* Click **Add Tokens**.
+
+Your account is updated with the GBA Token.
