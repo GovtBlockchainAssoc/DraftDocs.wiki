@@ -7,7 +7,7 @@ Approximate time to complete: 15 minutes
 You can install the MetaMask add-on in Chrome, FireFox, Opera, or the Brave web browser.
 
 * Open the web browser where you want to install MetaMask and go to https://metamask.io.
-* Select your web browser on the page, then click **Add **to initiate the installation.
+* Select your web browser on the page, then click **Add ** to initiate the installation.
 ![image](https://user-images.githubusercontent.com/58916728/75197949-4c57b400-5714-11ea-97f5-897e32b47f89.png)
 Turn on sync is optional.  You can close the dialog box to bypass this step.
 
