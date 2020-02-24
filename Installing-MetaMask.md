@@ -7,11 +7,18 @@ Approximate time to complete: 15 minutes
 You can install the MetaMask add-on in Chrome, FireFox, Opera, or the Brave web browser.
 
 * Open the web browser where you want to install MetaMask and go to https://metamask.io.
-* Select your web browser on the page, then click **Add ** to initiate the installation.
+* Select your web browser on the page, then click **Add** to initiate the installation.
 ![image](https://user-images.githubusercontent.com/58916728/75197949-4c57b400-5714-11ea-97f5-897e32b47f89.png)
+
+![image](https://user-images.githubusercontent.com/58916728/75198266-0c450100-5715-11ea-9b07-4cfef325a3af.png)
+
+![image](https://user-images.githubusercontent.com/58916728/75198438-71005b80-5715-11ea-9d1b-78ea21be7962.png)
+
 Turn on sync is optional.  You can close the dialog box to bypass this step.
+![image](https://user-images.githubusercontent.com/58916728/75198524-b6248d80-5715-11ea-97bf-bb476822ab9e.png)
 
 * Click **Get Started** to create a new wallet.
+![image](https://user-images.githubusercontent.com/58916728/75198655-04399100-5716-11ea-9df5-b32b099d7387.png)
 
 * Create a password (min 8 characters), review Terms of Use, and click Create.
 * Get your Secret Backup Phrase.  This is a 12-word phrase (also called a seed phrase) used for account recovery.
