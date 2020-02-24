@@ -18,39 +18,57 @@ Turn on sync is optional.  You can close the dialog box to bypass this step.
 ![image](https://user-images.githubusercontent.com/58916728/75198524-b6248d80-5715-11ea-97bf-bb476822ab9e.png)
 
 * Click **Get Started** to create a new wallet.
+
 ![image](https://user-images.githubusercontent.com/58916728/75198655-04399100-5716-11ea-9df5-b32b099d7387.png)
 
-* Create a password (min 8 characters), review Terms of Use, and click Create.
+* Create a password (min 8 characters), review Terms of Use, and click **Create**.
+
+![image](https://user-images.githubusercontent.com/58916728/75199140-1ff16700-5717-11ea-82a5-54e0e22406c4.png)
+
 * Get your Secret Backup Phrase.  This is a 12-word phrase (also called a seed phrase) used for account recovery.
     * Click the **Secret Backup Phrase lock icon** to view the phrase.
     * You should write it down and keep in a secure place.
     * You can also download the phrase to a text file (.txt) and save it to the default location specified in your web browser settings.  
 You’ll need to refer to your Secret Backup Phrase in the next step.
 
+![image](https://user-images.githubusercontent.com/58916728/75199247-778fd280-5717-11ea-8877-f3255d417ca4.png)
+
 Click **Next**.
 
 On the confirmation page, the words in your Secret Backup Phrase display in a randomized sequence under a confirmation box.
 
+![image](https://user-images.githubusercontent.com/58916728/75199317-a7d77100-5717-11ea-8275-92acea33292a.png)
+
 * **Click each word of your Secret Backup Phrase** (in order) to enter it in the confirmation box.
 You can drag the words to their correct positions in the confirmation box to complete your phrase.
+
+![image](https://user-images.githubusercontent.com/58916728/75199363-cd647a80-5717-11ea-9100-d3a296cce6a3.png)
 
 Click **Confirm**.
 
 The MetaMask add-on is installed and ready to use.
 
-# Adding GBA Tokens to Your MetaMask Wallet
+![image](https://user-images.githubusercontent.com/58916728/75199452-fd138280-5717-11ea-8998-ea9feffd33dc.png)
 
-* Log into your MetaMask account, open the menu then click **Add Token**.
+
+# Adding the GBA Token to Your MetaMask Wallet
+
+* Log into your MetaMask account, open the **menu** then click **Add Token**.
+
+![image](https://user-images.githubusercontent.com/58916728/75199498-216f5f00-5718-11ea-8fb3-d0fd390839b7.png)
 
 * Click **Add Token** again.
+![image](https://user-images.githubusercontent.com/58916728/75199541-406df100-5718-11ea-8e87-975c991d8a05.png)
 
-* Click Custom Token.
+* Click **Custom Token**.
   * Enter the GBA Token information:
-  * Token Contract Address:  TBD (?on etherscan.io)
+  * Token Contract Address:  TBD
   * Token Symbol:   GBA 
   * Decimals of Precision:   8
 
 * Click **Next**.
+
+![image](https://user-images.githubusercontent.com/58916728/75199655-7ca15180-5718-11ea-947a-8092f03aa06b.png)
 
 * Click **Add Tokens**.
 
