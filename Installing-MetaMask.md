@@ -1,6 +1,6 @@
 Installing MetaMask v0.2
 
-# Installing MetaMask and Adding GBA Tokens to Your Wallet
+# Installing MetaMask and Adding the GBA Token to Your Wallet
 
 This brief tutorial will walk you through the steps to install the MetaMask web browser add-on and add GBA Tokens to your wallet.
 Approximate time to complete: 15 minutes
