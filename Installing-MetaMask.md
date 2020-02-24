@@ -55,10 +55,11 @@ The MetaMask add-on is installed and ready to use.
 
 * Log into your MetaMask account, open the **menu** then click **Add Token**.
 
-![image](https://user-images.githubusercontent.com/58916728/75199498-216f5f00-5718-11ea-8fb3-d0fd390839b7.png)
+![image](https://user-images.githubusercontent.com/58916728/75199825-f9ccc680-5718-11ea-889d-eecb058c0782.png)
 
 * Click **Add Token** again.
-![image](https://user-images.githubusercontent.com/58916728/75199541-406df100-5718-11ea-8e87-975c991d8a05.png)
+
+![image](https://user-images.githubusercontent.com/58916728/75199980-5e882100-5719-11ea-92f3-623870387066.png)
 
 * Click **Custom Token**.
   * Enter the GBA Token information:
