@@ -2,15 +2,31 @@ Installing MetaMask - In Progress
 
 # Installing MetaMask and Adding GBA Tokens to Your Wallet
 
-This brief tutorial will walk you through the steps to install the MetaMask web browser add-on and add GBA Tokens to Your Wallet.
+This brief tutorial will walk you through the steps to install the MetaMask web browser add-on and add GBA Tokens to your wallet.
 Approximate time to complete: 15 minutes
 You can install the MetaMask add-on in Chrome, FireFox, Opera, or the Brave web browser.
 
-⦁	Open the web browser where you want to install MetaMask and go to https://metamask.io.
-⦁	Select your web browser on the page, then click Add to initiate the installation.
+* Open the web browser where you want to install MetaMask and go to https://metamask.io.
+* Select your web browser on the page, then click Add to initiate the installation.
 
 Turn on sync is optional.  You can close the dialog box to bypass this step.
 
-⦁	Click Get Started to create a new wallet.
+* Click **Get Started** to create a new wallet.
 
-⦁	Create a password (min 8 characters), review Terms of Use, and click Create.
+* Create a password (min 8 characters), review Terms of Use, and click Create.
+* Get your Secret Backup Phrase.  This is a 12-word phrase (also called a seed phrase) used for account recovery.
+    * Click the **Secret Backup Phrase lock icon** to view the phrase.
+    * You should write it down and keep in a secure place.
+    * You can also download the phrase to a text file (.txt) and save it to the default location specified in your web browser settings.  
+You’ll need to refer to your Secret Backup Phrase in the next step.
+
+Click **Next**.
+
+On the confirmation page, the words in your Secret Backup Phrase display in a randomized sequence under a confirmation box.
+
+* **Click each word of your Secret Backup Phrase** (in order) to enter it in the confirmation box.
+You can drag the words to their correct positions in the confirmation box to complete your phrase.
+
+Click **Confirm**.
+
+The MetaMask add-on is installed and ready to use.
