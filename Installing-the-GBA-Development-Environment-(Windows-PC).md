@@ -132,23 +132,23 @@ On a Linux machine, use the following **Code** installation instructions written
 * Make sure you are logged in as a user with sudo privileges.
 * Update the packages index and install the dependencies.
 
-`sudo apt update`
+  `sudo apt update`
 
-`sudo apt install` software-properties-common apt-transport-https wget`
+  `sudo apt install` software-properties-common apt-transport-https wget`
 
 * Import the Microsoft GPG key.
 
-`wget -q https://packages.microsoft.com/keys/microsoft.asc -O- | sudo apt-key add -`
+  `wget -q https://packages.microsoft.com/keys/microsoft.asc -O- | sudo apt-key add -`
 
 * Add the **VS Code** apt repository.
 
-`sudo add-apt-repository "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main"`
+  `sudo add-apt-repository "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main"`
 
 * Install the latest version of **Code**.
 
-`sudo apt update`
+  `sudo apt update`
 
-`sudo apt install code`
+  `sudo apt install code`
 
 You can now launch **VS Code** either from the command line (type `code`) or you can click on the **VS Code** icon (**Activities -> Visual Studio Code**).
 
@@ -186,7 +186,7 @@ The Azure Blockchain Development Kit simplifies how you create, connect to, buil
 
 * From within **Code**, open the command pallet: 
 
-Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet**.
+  Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet**.
 
 * Select **Azure Blockchain: New Solidity Project**.
 
@@ -200,9 +200,9 @@ Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet
 
 * Open a Linux shell prompt and issue the following commands to install Python.
 
-`sudo apt install python-pip`
+  `sudo apt install python-pip`
 
-`sudo apt install python2.7`
+  `sudo apt install python2.7`
 
 * Reopen **Code** and repeat the Command Pallet sequence in Step 5 above to view the pre-requisites again.  You will see that Python is now grayed out.
 
@@ -216,7 +216,7 @@ Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet
 
 * Test Ganache issuing the following command from a Linux Shell prompt:
 
-`ganache-cli –deterministic`
+  `ganache-cli –deterministic`
 
 * MetaMask must be running on the development network (Localhost 8545) for Ganache to produce blocks.  You can pause and un-pause Ganache’s block production by pressing Ctrl + S and Ctrl + Q respectively.  Note that Ganache creates 10 wallets with 100 ETH when it starts.
 
@@ -228,17 +228,17 @@ Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet
 
 Install the **OpenZeppelin CLI** globally by issuing the following commands at a Linux Shell prompt:
 
-`npm init –y`
+  `npm init –y`
 
-`npm install @openzeppelin/contracts-ethereum-package`
+  `npm install @openzeppelin/contracts-ethereum-package`
 
-`npm install @openzeppelin/upgrades@^2.5.0`
+  `npm install @openzeppelin/upgrades@^2.5.0`
 
 **This above command will most likely have errors.  Ignore them.**
 
-`sudo apt-get install build-essential`
+  `sudo apt-get install build-essential`
 
-`npm install -g @openzeppelin/cli`
+  `npm install -g @openzeppelin/cli`
 
 **This above command will most likely have errors.  Ignore them.**
 
