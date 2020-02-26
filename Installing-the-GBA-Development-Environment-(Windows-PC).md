@@ -76,3 +76,74 @@ Install the most recent version of Windows 10 from www.microsoft.com.
 
 If you already have windows installed, navigate to Windows Update: Windows Start button > Settings > Update & Security > Windows Update.
 
+## Step 2 - Confirm Windows Diagnostics & Feedback Settings
+
+Configure your Windows diagnostic and feedback settings, before you register with the Windows Insider Program. 
+
+GBA recommends WSL 2 for better performance.  This option requires that you first register with the Windows Insider Program to receive Windows Insider preview builds.  More information about the Windows Insider here.
+
+Alternatively, you can use WSL 1 which does not require a Windows Insider preview build of Windows. 
+
+Navigate to your Windows Diagnostics & feedback settings: **Windows Start button > Settings**.  Type **Diagnostics & feedback settings** into the search box.
+
+![image](https://user-images.githubusercontent.com/58916728/75301541-ea6c7c80-57ef-11ea-8189-27b71d44f8f5.png)
+
+Make sure the **Full** option is selected.
+
+![image](https://user-images.githubusercontent.com/58916728/75301608-1c7dde80-57f0-11ea-93c0-f7860a518c75.png)
+
+## Step 3 – Set up your Node.js development environment with WSL 2 (Windows Subsystem for Linux 2)
+
+Restart your computer whenever prompted during the installation process.
+
+To set up your Node.js development environment on WSL 2, you’ll first need to register with the Windows Insider Program so you can get Insider preview builds (required for WSL 2).
+
+You’ll use your existing Microsoft account, or you can create a new one.
+
+### Set Up Procedures
+
+The registration and environment set up procedures are on the Microsoft website:  
+[https://docs.microsoft.com/en-us/windows/nodejs/setup-on-wsl2](https://docs.microsoft.com/en-us/windows/nodejs/setup-on-wsl2)
+
+Use the information below to complete the procedures.
+
+Install Windows 10 Insider Preview Build	
+* On the Insider settings screen, select Slow (ring) then select Confirm at the next prompts.
+* WSL2 is broken on the current version of the Insider Build; the Slow option is a workaround.  
+
+(refer to the Microsoft website at the above URL for detailed instructions for the following):
+
+**Enable Windows Subsystem for Linux and Virtual Machine Platform**
+
+**Install a Linux Distribution**
+
+**Install WSL 2**
+
+**Install nvm, node.js, and npm**
+
+**Install your favorite code editor**
+Although you can use other IDEs, GBA recommends Visual Studio Code (a.k.a. “Code”) because it has a number of extensions – including the Azure Blockchain Development Kit – that will make life tremendously easier.
+
+Instructions to install **Visual Studio Code** and the **Remote-WSL Extension** are described here: [https://code.visualstudio.com/remote-tutorials/wsl/getting-started](https://code.visualstudio.com/remote-tutorials/wsl/getting-started)
+
+Note that the command for running VS Code from a Powershell WSL terminal is `code.exe`, not just `code `as stated in the instructions at link above.  
+
+On a Linux machine, use the following **Code** installation instructions written for and tested on Ubuntu 18.04 and Ubuntu 16.04:
+* Make sure you are logged in as a user with sudo privileges.
+* Update the packages index and install the dependencies.
+
+`sudo apt update`
+`sudo apt install software-properties-common apt-transport-https wget`
+
+* Import the Microsoft GPG key.
+
+`wget -q https://packages.microsoft.com/keys/microsoft.asc -O- | sudo apt-key add -`
+
+* Add the **VS Code** apt repository.
+
+`sudo add-apt-repository "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main"`
+
+* Install the latest version of **Code**.
+
+`sudo apt update`
+`sudo apt install code`
