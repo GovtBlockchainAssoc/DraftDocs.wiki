@@ -55,4 +55,46 @@ Your Microsoft Azure account is now ready for use.
  
 The specific options you’ll select for the GBA network are the following:
 
+###Basics
+(select the Join Existing network option)
 
+###Deployment regions (enter your regions)
+TBD
+
+###Network size and performance 
+Number of load balanced validator nodes: 2
+
+###Ethereum settings  
+**Consortium Member ID:** Enter ID as assigned by Mark Waser (mark.waser@gmail.com)
+
+**Network ID:**
+
+**Admin Ethereum Address:** 0xc13b4e4cB7c2AF0D90A293d4d94De61Bf5317504
+                
+**Consortium Data Url:** [http://etht5zt7j-dns-eg1.eastus2.cloudapp.azure.com:3001](http://etht5zt7j-dns-eg1.eastus2.cloudapp.azure.com:3001)          
+
+**Advanced Options:** Disable
+
+Note: Other hosting platforms will need the information listed for the above 4 Ethereum Settings page as well. 
+
+**Monitoring:** Disable
+
+**Summary** (Review your settings)
+
+The node will then connect with the GBA main blockchain, receive all necessary Solidity code automatically as part of the syncing process and start operating as soon as the sync process is complete.
+
+## (Node Owners) Nominate Yourself as a Validator
+
+* After completing node setup, node owners need to nominate themselves to be a validator. 
+Instructions are at [https://docs.microsoft.com/en-us/azure/blockchain/templates/ethereum-poa-deployment#governance-dapp](https://docs.microsoft.com/en-us/azure/blockchain/templates/ethereum-poa-deployment#governance-dapp) 
+
+## Configure BlockScout
+
+* Follow the instructions at the link below to set up **BlockScout**.
+
+BlockScout is an open-source application that enables users to inspect and analyze transactions on Ethereum Virtual Machine (EVM) blockchains.
+
+[https://github.com/Azure-Samples/blockchain/tree/master/ledger/template/ethereum-on-azure/technology-samples/blockscout](https://github.com/Azure-Samples/blockchain/tree/master/ledger/template/ethereum-on-azure/technology-samples/blockscout)
+
+
+All done!
