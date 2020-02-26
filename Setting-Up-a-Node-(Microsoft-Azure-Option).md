@@ -23,9 +23,11 @@ The blockchain service will not be free but you will get $200 credit for the fir
 ![image](https://user-images.githubusercontent.com/58916728/75304492-3c190500-57f8-11ea-9892-9825c8412666.png)
 
 
+
 Sign into your Microsoft account or create a new one.
 
 ![image](https://user-images.githubusercontent.com/58916728/75304563-68cd1c80-57f8-11ea-86b6-7c574f6c0a3f.png)
+
 
 Complete the About You form and select **Next**.
   * Country/Region
