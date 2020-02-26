@@ -132,9 +132,9 @@ On a Linux machine, use the following **Code** installation instructions written
 * Make sure you are logged in as a user with sudo privileges.
 * Update the packages index and install the dependencies.
 
-`sudo apt update
+`sudo apt update`
 
-`sudo apt install software-properties-common apt-transport-https wget`
+`sudo apt install` software-properties-common apt-transport-https wget`
 
 * Import the Microsoft GPG key.
 
@@ -180,5 +180,47 @@ The Azure Blockchain Development Kit simplifies how you create, connect to, buil
 
 ![image](https://user-images.githubusercontent.com/58916728/75303185-d24b2c00-57f4-11ea-97df-2585241c7f51.png)
 
+* Click on any of the **Reload Required** buttons to restart **Code**. 
 
+## Step 5 – Install Pre-requisites
+
+* From within **Code**, open the command pallet: 
+
+Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet**.
+
+* Select **Azure Blockchain: New Solidity Project**.
+
+* Wait a few seconds and you will likely see that you are still missing the required apps: Python 2, Truffle Suite and Ganache CLI.
+
+![image](https://user-images.githubusercontent.com/58916728/75303479-aed4b100-57f5-11ea-8f01-128aee723695.png)
+
+* Close **Code**
+
+## Step 6 - Install Python, Truffle Suite, and Ganache
+
+* Open a Linux shell prompt and issue the following commands to install Python.
+
+`sudo apt install python-pip`
+
+`sudo apt install python2.7`
+
+* Reopen **Code** and repeat the Command Pallet sequence in Step 5 above to view the pre-requisites again.  You will see that Python is now grayed out.
+
+* Click on the **Install Truffle Suite** button and wait until the Installing Truffle Suite message in the bottom status bar disappears.
+
+* Click on the **Install Ganache CLI** button and wait until the Installing Ganache CLI message disappears.
+
+* Close **Code**.
+
+## Step 7 – Test Ganache 
+
+* Test Ganache issuing the following command from a Linux Shell prompt:
+
+`ganache-cli –deterministic`
+
+* MetaMask must be running on the development network (Localhost 8545) for Ganache to produce blocks.  You can pause and un-pause Ganache’s block production by pressing Ctrl + S and Ctrl + Q respectively.  Note that Ganache creates 10 wallets with 100 ETH when it starts.
+
+* Import one of the Private Keys into MetaMask.  You’ll need the Ethereum for gas later.
+
+* Close **Ganache**.
 
