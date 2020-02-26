@@ -224,3 +224,22 @@ Press **Ctrl + Shift + P**, or from the top menu, select **View > Command Pallet
 
 * Close **Ganache**.
 
+## Step 8 – Install OpenZeppelin
+
+Install the **OpenZeppelin CLI** globally by issuing the following commands at a Linux Shell prompt:
+
+`npm init –y`
+
+`npm install @openzeppelin/contracts-ethereum-package`
+
+`npm install @openzeppelin/upgrades@^2.5.0`
+
+**This above command will most likely have errors.  Ignore them.**
+
+`sudo apt-get install build-essential`
+
+`npm install -g @openzeppelin/cli`
+
+**This above command will most likely have errors.  Ignore them.**
+
+You’re all set!
