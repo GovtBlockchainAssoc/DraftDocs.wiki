@@ -132,7 +132,8 @@ On a Linux machine, use the following **Code** installation instructions written
 * Make sure you are logged in as a user with sudo privileges.
 * Update the packages index and install the dependencies.
 
-`sudo apt update`
+`sudo apt update
+
 `sudo apt install software-properties-common apt-transport-https wget`
 
 * Import the Microsoft GPG key.
@@ -146,4 +147,38 @@ On a Linux machine, use the following **Code** installation instructions written
 * Install the latest version of **Code**.
 
 `sudo apt update`
+
 `sudo apt install code`
+
+You can now launch **VS Code** either from the command line (type `code`) or you can click on the **VS Code** icon (**Activities -> Visual Studio Code**).
+
+### Switching between WSL and Code windows
+
+If you are using **Code** on a Windows machine, it is always necessary to be aware whether you are currently in a **WSL Code** window or a **Windows Code** window.  
+
+The way to tell is to look in the lower left corner.
+  
+If it doesn’t say WSL: UBUntu-18.04 next to the “Open a remote window” icon ![image](https://user-images.githubusercontent.com/58916728/75302560-0c1b3300-57f3-11ea-8adb-20c935328760.png) then you are in a **Windows** window.
+
+![image](https://user-images.githubusercontent.com/58916728/75302696-6d430680-57f3-11ea-9372-1761c4212dc4.png)
+
+* To switch to a WSL window, click on the icon ![image](https://user-images.githubusercontent.com/58916728/75302560-0c1b3300-57f3-11ea-8adb-20c935328760.png) and select Remote-WSL: New Window from the top of the dropdown that appears at the top of the screen.
+
+![image](https://user-images.githubusercontent.com/58916728/75302780-b72bec80-57f3-11ea-9173-f3ca769c3c2a.png)
+
+* To switch back to a Windows **Code** window, click on WSL: UBUntu-18.04 ![image](https://user-images.githubusercontent.com/58916728/75302908-1689fc80-57f4-11ea-982e-60146c64a607.png) and select **Close Remote Connection** from the bottom of the dropdown that appears at the top of the screen.
+
+## Step 4 – Install the Azure Blockchain Development Kit for Ethereum extension on WSL
+
+The Azure Blockchain Development Kit simplifies how you create, connect to, build and deploy smart contracts on Ethereum ledgers
+
+* Open **Code** from a Linux prompt and ensure that you are in a WSL window. 
+
+* Click on the Extensions icon (the fifth icon in the left-hand toolbar) ![image](https://user-images.githubusercontent.com/58916728/75303039-68cb1d80-57f4-11ea-9cdc-f7c8f1791ee7.png) 
+
+* Type “**Azure Blockchain**” in the Search Extensions in Marketplace search box and click on the green **Install** button to install the Azure Blockchain Development Kit for Ethereum extension.  It will also install Azure Account and Solidity.
+
+![image](https://user-images.githubusercontent.com/58916728/75303185-d24b2c00-57f4-11ea-97df-2585241c7f51.png)
+
+
+
