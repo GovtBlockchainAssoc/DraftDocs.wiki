@@ -1,1 +1,1 @@
-Home Page
+Use the nav bar to the right to review draft docs.
