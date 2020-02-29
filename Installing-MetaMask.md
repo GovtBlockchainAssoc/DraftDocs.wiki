@@ -1,9 +1,12 @@
-Installing MetaMask v0.2
+Installing MetaMask v0.3 - 
+**updates in progress 2/29/2020**
 
 # Installing MetaMask and Adding the GBA Token to Your Wallet
 
-This brief tutorial will walk you through the steps to install the MetaMask web browser add-on and add GBA Tokens to your wallet.
+This brief tutorial will walk you through the steps to install the MetaMask web browser add-on and add GBA Tokens (GER) to your wallet.  Note: GER is the temporary GBA test token. 
+
 Approximate time to complete: 15 minutes
+
 You can install the MetaMask add-on in Chrome, FireFox, Opera, or the Brave web browser.
 
 * Open the web browser where you want to install MetaMask and go to https://metamask.io.
@@ -62,10 +65,10 @@ The MetaMask add-on is installed and ready to use.
 ![image](https://user-images.githubusercontent.com/58916728/75199980-5e882100-5719-11ea-92f3-623870387066.png)
 
 * Click **Custom Token**.
-  * Enter the GBA Token information:
-  * Token Contract Address:  TBD
-  * Token Symbol:   GBA 
-  * Decimals of Precision:   8
+  * Enter the GBA Token information below.  The temporary test tokens are "Gerard Tokens" 
+    * Token Contract Address:  0x968bC6E4CD7f62E0700106b93e5f576cb0d92758
+    * Token Symbol:   "GER" should auto-populate when you enter the contract address. 
+    * Decimals of Precision: Number will auto-populate when you enter the contract address.
 
 * Click **Next**.
 
@@ -73,4 +76,5 @@ The MetaMask add-on is installed and ready to use.
 
 * Click **Add Tokens**.
 
-Your account is updated with the GBA Token.
+Your account is updated with the temporary GBA token (GER).
+
