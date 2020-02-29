@@ -57,6 +57,21 @@ The MetaMask add-on is installed and ready to use.
 ![image](https://user-images.githubusercontent.com/58916728/75199452-fd138280-5717-11ea-8998-ea9feffd33dc.png)
 
 
-** Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to see the Copy to clipboard option.
+** Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to see the Copy to clipboard option.  You'll need your wallet address later to receive tokens.
 
+
+----
+Open wallet
+
+Log into your MetaMask account, open the **menu** then click **Add Token**.
+
+![image](https://user-images.githubusercontent.com/58916728/75199825-f9ccc680-5718-11ea-889d-eecb058c0782.png)
+
+![Add Token 1](https://user-images.githubusercontent.com/58916728/75613735-f739ea80-5ae5-11ea-8633-e610d422cb74.png)
+
+
+
+Click the dropdown next to "Main Ethereum Network", select **Custom RPC**, and click **Next**.
+
+![Select custom RPC](https://user-images.githubusercontent.com/58916728/75613628-d91fba80-5ae4-11ea-813c-22b93175f614.png)
 
