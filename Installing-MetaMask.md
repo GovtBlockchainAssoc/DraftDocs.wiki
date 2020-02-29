@@ -59,36 +59,4 @@ The MetaMask add-on is installed and ready to use.
 
 ** Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to see the Copy to clipboard option.
 
-![wallet address](https://user-images.githubusercontent.com/58916728/75610872-1591ed00-5aca-11ea-808d-6b55fc9e2faa.png)
-
-![wallet address hover](https://user-images.githubusercontent.com/58916728/75610937-9f41ba80-5aca-11ea-9ff4-4d7b4fb83132.png)
-
-# Adding the GBA Token to Your MetaMask Wallet
-
-* Log into your MetaMask account, open the **menu** then click **Add Token**.
-
-![image](https://user-images.githubusercontent.com/58916728/75199825-f9ccc680-5718-11ea-889d-eecb058c0782.png)
-
-* Click **Add Token** again.
-
-![image](https://user-images.githubusercontent.com/58916728/75199980-5e882100-5719-11ea-92f3-623870387066.png)
-
-* Click **Custom Token**.
-  * Enter the GBA Token information below.  The temporary test tokens are "Gerard Tokens" 
-    * Token Contract Address:  **0x968bC6E4CD7f62E0700106b93e5f576cb0d92758**
-    * Token Symbol: **GER**  
-    * Decimals of Precision: **8**
-
-* Click **Next**.
-
-![AddToken-1](https://user-images.githubusercontent.com/58916728/75611061-d795c880-5acb-11ea-9110-e9bd6f1ea012.png)
-
-
-* Click **Add Tokens**.
-
-![AddToken-2](https://user-images.githubusercontent.com/58916728/75611114-61de2c80-5acc-11ea-9138-599e394a46d3.png)
-
-Your account is updated with the temporary GBA token (GER).
-
-![GERTokenAdded](https://user-images.githubusercontent.com/58916728/75611170-e761dc80-5acc-11ea-8434-708b796fddca.png)
 
