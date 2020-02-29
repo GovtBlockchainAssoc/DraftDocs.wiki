@@ -90,3 +90,5 @@ The MetaMask add-on is installed and ready to use.
 
 Your account is updated with the temporary GBA token (GER).
 
+![GERTokenAdded](https://user-images.githubusercontent.com/58916728/75611170-e761dc80-5acc-11ea-8434-708b796fddca.png)
+
