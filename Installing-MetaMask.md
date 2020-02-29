@@ -75,15 +75,18 @@ The MetaMask add-on is installed and ready to use.
 
 * Click **Custom Token**.
   * Enter the GBA Token information below.  The temporary test tokens are "Gerard Tokens" 
-    * Token Contract Address:  0x968bC6E4CD7f62E0700106b93e5f576cb0d92758
-    * Token Symbol:   "GER" should auto-populate when you enter the contract address. 
-    * Decimals of Precision: Number will auto-populate when you enter the contract address.
+    * Token Contract Address:  **0x968bC6E4CD7f62E0700106b93e5f576cb0d92758**
+    * Token Symbol: **GER**  
+    * Decimals of Precision: **8**
 
 * Click **Next**.
 
-![image](https://user-images.githubusercontent.com/58916728/75199655-7ca15180-5718-11ea-947a-8092f03aa06b.png)
+![AddToken-1](https://user-images.githubusercontent.com/58916728/75611061-d795c880-5acb-11ea-9110-e9bd6f1ea012.png)
+
 
 * Click **Add Tokens**.
+
+![AddToken-2](https://user-images.githubusercontent.com/58916728/75611114-61de2c80-5acc-11ea-9138-599e394a46d3.png)
 
 Your account is updated with the temporary GBA token (GER).
 
