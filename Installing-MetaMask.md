@@ -15,9 +15,12 @@ You can install the MetaMask add-on in Chrome, FireFox, Opera, or the Brave web 
 
 ![image](https://user-images.githubusercontent.com/58916728/75198266-0c450100-5715-11ea-9b07-4cfef325a3af.png)
 
+
 ![image](https://user-images.githubusercontent.com/58916728/75198438-71005b80-5715-11ea-9d1b-78ea21be7962.png)
 
+
 Turn on sync is optional.  You can close the dialog box to bypass this step.
+
 ![image](https://user-images.githubusercontent.com/58916728/75198524-b6248d80-5715-11ea-97bf-bb476822ab9e.png)
 
 * Click **Get Started** to create a new wallet.
@@ -53,6 +56,12 @@ The MetaMask add-on is installed and ready to use.
 
 ![image](https://user-images.githubusercontent.com/58916728/75199452-fd138280-5717-11ea-8998-ea9feffd33dc.png)
 
+
+** Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to see the Copy to clipboard option.
+
+![wallet address](https://user-images.githubusercontent.com/58916728/75610872-1591ed00-5aca-11ea-808d-6b55fc9e2faa.png)
+
+![wallet address hover](https://user-images.githubusercontent.com/58916728/75610937-9f41ba80-5aca-11ea-9ff4-4d7b4fb83132.png)
 
 # Adding the GBA Token to Your MetaMask Wallet
 
