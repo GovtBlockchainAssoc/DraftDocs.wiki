@@ -63,15 +63,17 @@ The MetaMask add-on is installed and ready to use.
 ----
 Open wallet
 
-Log into your MetaMask account, open the **menu** then click **Add Token**.
+Log into your MetaMask account.
 
-![image](https://user-images.githubusercontent.com/58916728/75199825-f9ccc680-5718-11ea-889d-eecb058c0782.png)
-
-![Add Token 1](https://user-images.githubusercontent.com/58916728/75613735-f739ea80-5ae5-11ea-8633-e610d422cb74.png)
-
-
-
-Click the dropdown next to "Main Ethereum Network", select **Custom RPC**, and click **Next**.
+Click on the down arrow next to the Main Ethereum Network.
+Choose Custom RPC. 
 
 ![Select custom RPC](https://user-images.githubusercontent.com/58916728/75613628-d91fba80-5ae4-11ea-813c-22b93175f614.png)
 
+Enter a name (e.g., GBA Hub)
+
+Click on dropdown arrow.
+
+Choose your entry (GBA Hub)
+
+Click Add Token.
