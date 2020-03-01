@@ -72,5 +72,4 @@ Review the transaction.  If accurate, click **Confirm** to send the tokens.
 
 You can view the transaction in your **Transaction History**.
 
-
-
+![Transaction History](https://user-images.githubusercontent.com/58916728/75629410-bb129280-5b96-11ea-9015-6105f94d7c30.png)
