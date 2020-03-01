@@ -1,6 +1,4 @@
-draft in progress 3/1/2020
-
-During GBBP test phase, using GER token.
+This page provides instructions to GBBP testers.  During the initial GBBP test phase, you'll be completing transactions using the temporary **GER **token.
 
 Before you send or receive GBA test tokens, you'll first need to install MetaMask and set up a wallet.
 Refer to the instructions here: [Installing MetaMask](https://github.com/GovtBlockchainAssoc/DraftDocs/wiki/Installing-MetaMask)
