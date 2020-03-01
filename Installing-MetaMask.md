@@ -94,6 +94,8 @@ Click **Save**.
 
 MetaMask will connect to the RPC URL you entered.
 
+_If the connection doesn't complete within a few minutes, close then reopen your web browser, and repeat steps 7 and 8._
+
 ## Step 9
 
 Click on the network dropdown icon and select **GBA Hub**.
