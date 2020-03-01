@@ -66,7 +66,9 @@ On the **Send Tokens** window, the Transaction Fee is updated to **0** to reflec
 
 ### Step 8
  
-Click **Confirm** to send the tokens.
+Review the transaction.  If accurate, click **Confirm** to send the tokens.
+
+![Review and Click Confirm](https://user-images.githubusercontent.com/58916728/75629363-535c4780-5b96-11ea-85ae-a75f18e29e1e.png)
 
 You can view the transaction in your **Transaction History**.
 
