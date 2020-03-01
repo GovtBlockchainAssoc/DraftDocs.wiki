@@ -1,5 +1,5 @@
 Installing MetaMask v0.3 - 
-**updates in progress 2/29/2020**
+**updates in progress 3/1/2020**
 
 # Installing MetaMask and Adding the GBA Token to Your Wallet
 
@@ -60,20 +60,58 @@ The MetaMask add-on is installed and ready to use.
 ** Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to see the Copy to clipboard option.  You'll need your wallet address later to receive tokens.
 
 
-----
-Open wallet
-
-Log into your MetaMask account.
-
 Click on the down arrow next to the Main Ethereum Network.
+
 Choose Custom RPC. 
 
 ![Select custom RPC](https://user-images.githubusercontent.com/58916728/75613628-d91fba80-5ae4-11ea-813c-22b93175f614.png)
 
-Enter a name (e.g., GBA Hub)
+* Enter the Network Name: GBA Hub
 
-Click on dropdown arrow.
+* Enter New RPC URL: [http://etht5zt7j-dns-reg1.eastus2.cloudapp.azure.com:8540](http://etht5zt7j-dns-reg1.eastus2.cloudapp.azure.com:8540)
 
-Choose your entry (GBA Hub)
+* Enter Symbol: ETH
 
-Click Add Token.
+Click **Save**.
+
+![Enter Network Info](https://user-images.githubusercontent.com/58916728/75627546-eccf2d80-5b85-11ea-8b2c-a37c9e60744d.png)
+
+MetaMask will connect to the RPC URL you entered.
+
+Click on the network dropdown icon and select GBA Hub.
+
+![Click Network Dropdown](https://user-images.githubusercontent.com/58916728/75627588-4c2d3d80-5b86-11ea-9f5b-122c0d30565a.png)
+
+![Select GBA Hub](https://user-images.githubusercontent.com/58916728/75627603-754dce00-5b86-11ea-9fbc-b56840dd2661.png)
+
+With the GBA Hub network selected, select the  menu icon.
+
+![Select Menu](https://user-images.githubusercontent.com/58916728/75627620-957d8d00-5b86-11ea-884f-fb657c8e4dae.png)
+
+
+Select Add Token.
+
+![Add Token 1](https://user-images.githubusercontent.com/58916728/75627632-bf36b400-5b86-11ea-936b-2ba9b51ad300.png)
+
+Select the **Custom Token** tab.
+
+Enter (copy and paste) the Token Contract Address : **0x968bC6E4CD7f62E0700106b93e5f576cb0d92758**
+
+The Token Symbol (GER) and Decimals of Precision (2) fields will auto-populate.
+
+Click **Next**.
+
+![Add Token 2](https://user-images.githubusercontent.com/58916728/75627661-015ff580-5b87-11ea-937b-6cb8f659c680.png)
+
+Click **Add Tokens**.
+
+![Add Token 3](https://user-images.githubusercontent.com/58916728/75627691-3d935600-5b87-11ea-9ab8-078050dd7561.png)
+
+The GER tokens are added to your wallet.
+
+![View Tokens 1](https://user-images.githubusercontent.com/58916728/75627709-76cbc600-5b87-11ea-9571-6752463c6cf1.png)
+
+Refer to instructions [here](https://github.com/GovtBlockchainAssoc/DraftDocs/wiki/Sending-and-Receiving-Tokens)/wiki/Sending-and-Receiving-Tokens to send and receive GER tokens.
+
+
+
