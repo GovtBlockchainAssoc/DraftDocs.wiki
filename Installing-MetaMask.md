@@ -32,9 +32,10 @@ Create a password (min 8 characters), review Terms of Use, and click **Create**.
 ![image](https://user-images.githubusercontent.com/58916728/75199140-1ff16700-5717-11ea-82a5-54e0e22406c4.png)
 
 Get your Secret Backup Phrase.  This is a 12-word phrase (also called a seed phrase) used for account recovery.
-    * Click the **Secret Backup Phrase lock icon** to view the phrase.
+    *  Click the **Secret Backup Phrase lock icon** to view the phrase.
+
     * You should write it down and keep in a secure place.
-    * You can also download the phrase to a text file (.txt) and save it to the default location specified in your web browser settings.  
+ 
 You’ll need to refer to your Secret Backup Phrase in the next step.
 
 ![image](https://user-images.githubusercontent.com/58916728/75199247-778fd280-5717-11ea-8877-f3255d417ca4.png)
