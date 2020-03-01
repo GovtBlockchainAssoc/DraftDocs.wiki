@@ -112,7 +112,7 @@ The GER tokens are added to your wallet.
 
 ![View Tokens 1](https://user-images.githubusercontent.com/58916728/75627709-76cbc600-5b87-11ea-9571-6752463c6cf1.png)
 
-Refer to instructions [here](https://github.com/GovtBlockchainAssoc/DraftDocs/wiki/Sending-and-Receiving-Tokens)/wiki/Sending-and-Receiving-Tokens to send and receive GER tokens.
+Instructions for sending and receiving GER tokens are here: https://github.com/GovtBlockchainAssoc/DraftDocs/wiki/Sending-and-Receiving-Tokens
 
 
 
