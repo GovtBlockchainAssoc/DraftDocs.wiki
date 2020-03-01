@@ -1,7 +1,4 @@
-Installing MetaMask v0.3 - 
-**updates in progress 3/1/2020**
-
-# Installing MetaMask and Adding the GBA Token to Your Wallet
+# Installing MetaMask and Adding the GBA Test Token to Your Wallet
 
 This brief tutorial will walk you through the steps to install the MetaMask web browser add-on and add GBA Tokens (GER) to your wallet.  Note: GER is the temporary GBA test token. 
 
