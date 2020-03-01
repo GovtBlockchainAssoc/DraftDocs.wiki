@@ -48,7 +48,7 @@ Enter (copy, paste) the recipient's wallet address.
  
 Enter **Amount** and click **Advanced Options**.
 
-_Transaction fee TBD_
+_Transaction fee_
 
 ![Click Advanced Options](https://user-images.githubusercontent.com/58916728/75628866-c8794e00-5b91-11ea-9856-ad61d6923e97.png)
 
