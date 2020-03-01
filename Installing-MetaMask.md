@@ -9,6 +9,8 @@ Approximate time to complete: 15 minutes
 
 You can install the MetaMask add-on in Chrome, FireFox, Opera, or the Brave web browser.
 
+## Step 1
+
 Open the web browser where you want to install MetaMask and go to https://metamask.io.
 Select your web browser on the page, then click **Add** to initiate the installation.
 ![image](https://user-images.githubusercontent.com/58916728/75197949-4c57b400-5714-11ea-97f5-897e32b47f89.png)
@@ -23,13 +25,19 @@ Turn on sync is optional.  You can close the dialog box to bypass this step.
 
 ![image](https://user-images.githubusercontent.com/58916728/75198524-b6248d80-5715-11ea-97bf-bb476822ab9e.png)
 
+## Step 2
+
 Click **Get Started** to create a new wallet.
 
 ![image](https://user-images.githubusercontent.com/58916728/75198655-04399100-5716-11ea-9df5-b32b099d7387.png)
 
+## Step 3
+
 Create a password (min 8 characters), review Terms of Use, and click **Create**.
 
 ![image](https://user-images.githubusercontent.com/58916728/75199140-1ff16700-5717-11ea-82a5-54e0e22406c4.png)
+
+## Step 4
 
 Get your Secret Backup Phrase.  This is a 12-word phrase (also called a seed phrase) used for account recovery.
     *  Click the **Secret Backup Phrase lock icon** to view the phrase.
@@ -42,6 +50,8 @@ You’ll need to refer to your Secret Backup Phrase in the next step.
 
 Click **Next**.
 
+## Step 5
+
 On the confirmation page, the words in your Secret Backup Phrase display in a randomized sequence under a confirmation box.
 
 ![image](https://user-images.githubusercontent.com/58916728/75199317-a7d77100-5717-11ea-8275-92acea33292a.png)
@@ -53,19 +63,24 @@ You can drag the words to their correct positions in the confirmation box to com
 
 Click **Confirm**.
 
-The MetaMask add-on is installed and ready to use.
+The MetaMask add-on is installed.
 
 ![image](https://user-images.githubusercontent.com/58916728/75199452-fd138280-5717-11ea-8998-ea9feffd33dc.png)
 
+## Step 6
 
-Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to see the Copy to clipboard option.  You'll need your wallet address later to receive tokens.
+Your public wallet address displays at the top of the wallet window.  Place your mouse over the address to use the Copy to clipboard option.  You'll need your wallet address later to receive tokens.
 
+## Step 7
 
 Click on the dropdown arrow next to the Main Ethereum Network.
 
 Choose **Custom RPC**. 
 
 ![Select custom RPC](https://user-images.githubusercontent.com/58916728/75613628-d91fba80-5ae4-11ea-813c-22b93175f614.png)
+
+
+## Step 8
 
 * Enter the Network Name: GBA Hub
 
@@ -79,22 +94,31 @@ Click **Save**.
 
 MetaMask will connect to the RPC URL you entered.
 
+## Step 9
+
 Click on the network dropdown icon and select GBA Hub.
 
 ![Click Network Dropdown](https://user-images.githubusercontent.com/58916728/75627588-4c2d3d80-5b86-11ea-9f5b-122c0d30565a.png)
 
 ![Select GBA Hub](https://user-images.githubusercontent.com/58916728/75627603-754dce00-5b86-11ea-9fbc-b56840dd2661.png)
 
-With the GBA Hub network selected, select the  menu icon.
+## Step 10
+
+With the GBA Hub network selected, select the menu icon.
 
 ![Select Menu](https://user-images.githubusercontent.com/58916728/75627620-957d8d00-5b86-11ea-884f-fb657c8e4dae.png)
 
+## Step 11
 
 Select **Add Token**.
 
 ![Add Token 1](https://user-images.githubusercontent.com/58916728/75627632-bf36b400-5b86-11ea-936b-2ba9b51ad300.png)
 
+## Step 12
+
 Select the **Custom Token** tab.
+
+## Step 13
 
 Enter (copy and paste) the Token Contract Address : **0x968bC6E4CD7f62E0700106b93e5f576cb0d92758**
 
@@ -103,6 +127,8 @@ The Token Symbol (GER) and Decimals of Precision (2) fields will auto-populate.
 Click **Next**.
 
 ![Add Token 2](https://user-images.githubusercontent.com/58916728/75627661-015ff580-5b87-11ea-937b-6cb8f659c680.png)
+
+## Step 14
 
 Click **Add Tokens**.
 
