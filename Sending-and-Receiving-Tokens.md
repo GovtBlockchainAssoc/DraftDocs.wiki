@@ -24,25 +24,46 @@ To send tokens, login to your MetaMask wallet and select the **Menu** icon.
 
 ![Click Menu](https://user-images.githubusercontent.com/58916728/75628350-0031c700-5b8d-11ea-81a8-eb42293de846.png)
 
+### Step 1
 
 Select the **GER** Token.
 
 ![Select GER Token](https://user-images.githubusercontent.com/58916728/75628376-40914500-5b8d-11ea-95f0-e402797f46bb.png)
 
+### Step 2 
+
 Click **Send**.
 
 ![Click Send](https://user-images.githubusercontent.com/58916728/75628491-4dfaff00-5b8e-11ea-8e05-62fe12cfad72.png)
+
+### Step 3
 
 Enter (copy, paste) the recipient's wallet address.
 
 ![Add Recipient](https://user-images.githubusercontent.com/58916728/75628504-826ebb00-5b8e-11ea-8acf-c8f09d722654.png)
 
-Enter **Amount** and click **Next**.
+### Step 4
+ 
+Enter **Amount** and click **Advanced Options**.
 
 _Transaction fee TBD_
 
-![Send Tokens Form](https://user-images.githubusercontent.com/58916728/75628577-4425cb80-5b8f-11ea-8e15-0af6ffbb849a.png)
+![Click Advanced Options](https://user-images.githubusercontent.com/58916728/75628866-c8794e00-5b91-11ea-9856-ad61d6923e97.png)
 
+### Step 5
+ 
+In the Gas Price field, enter **0** and click **Save**.
+
+![Enter Gas Price 0](https://user-images.githubusercontent.com/58916728/75628879-ee065780-5b91-11ea-9440-a9afd43c2721.png)
+
+### Step 6
+ 
+On the **Send Tokens** window, the Transaction Fee is updated to **0** to reflect your Gas Price settings.
+
+![Click Next](https://user-images.githubusercontent.com/58916728/75628902-27d75e00-5b92-11ea-9f51-5ce9a3374e34.png)
+
+### Step 7
+ 
 Click **Confirm** to send the tokens.
 
 You can view the transaction in your **Transaction History**.
