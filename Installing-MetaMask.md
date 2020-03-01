@@ -96,7 +96,7 @@ MetaMask will connect to the RPC URL you entered.
 
 ## Step 9
 
-Click on the network dropdown icon and select GBA Hub.
+Click on the network dropdown icon and select **GBA Hub**.
 
 ![Click Network Dropdown](https://user-images.githubusercontent.com/58916728/75627588-4c2d3d80-5b86-11ea-9f5b-122c0d30565a.png)
 
@@ -104,7 +104,7 @@ Click on the network dropdown icon and select GBA Hub.
 
 ## Step 10
 
-With the GBA Hub network selected, select the menu icon.
+With the GBA Hub network selected, select the **menu icon**.
 
 ![Select Menu](https://user-images.githubusercontent.com/58916728/75627620-957d8d00-5b86-11ea-884f-fb657c8e4dae.png)
 
@@ -118,8 +118,6 @@ Select **Add Token**.
 
 Select the **Custom Token** tab.
 
-## Step 13
-
 Enter (copy and paste) the Token Contract Address : **0x968bC6E4CD7f62E0700106b93e5f576cb0d92758**
 
 The Token Symbol (GER) and Decimals of Precision (2) fields will auto-populate.
@@ -128,7 +126,7 @@ Click **Next**.
 
 ![Add Token 2](https://user-images.githubusercontent.com/58916728/75627661-015ff580-5b87-11ea-937b-6cb8f659c680.png)
 
-## Step 14
+## Step 13
 
 Click **Add Tokens**.
 
