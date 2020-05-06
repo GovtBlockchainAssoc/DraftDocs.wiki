@@ -1,6 +1,4 @@
-Installing the GBA Development Environment (Windows PC) v0.6 (in progress)
-
-# Installing the GBA Development Environment (Windows PC)
+v0.6 
 
 This tutorial will walk you through the steps to set up the standard GBA development environment.
 
