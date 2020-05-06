@@ -1,7 +1,3 @@
-# Setting Up a Node (Microsoft Azure Option)
-
-(in progress)
-
 These instructions will walk you through the steps to set up and deploy the Ethereum Proof-of-Authority (PoA) GBA blockchain node on Microsoft Azure.  This is the simplest option for setting up a node on the GBA blockchain – no development or tech support skills are required, just fill out the forms and it will happen automatically.
 You can also run a node in AWS (or any other cloud provider that provides virtual machines) or on an in-house server.
  
